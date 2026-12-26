@@ -10,6 +10,7 @@ Programo desde 1986 e ensino programação desde 1996. Aqui ficam os exemplos pr
 - Instagram: https://www.instagram.com/profosvaldoprosper/
 - Facebook: https://www.facebook.com/profile.php?id=61597922991926
 - LinkedIn: https://www.linkedin.com/in/osvaldoprosper
+- X: https://x.com/osvaldoprosper
 - Livro "Do Mainframe ao Agente": https://a.co/d/0dPyMjgE
 
 ## Temas
